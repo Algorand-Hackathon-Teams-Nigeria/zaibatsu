@@ -6,7 +6,6 @@
 /.pnp
 .pnp.js
 .yarn/install-state.gz
-.env
 .env_copy
 # testing
 /coverage
@@ -39,3 +38,4 @@ env-prod
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+config.bat
